@@ -25,17 +25,17 @@ img{max-width:100%;height:auto}
 @media(max-width:640px){.topbar .tb-left{display:none}.topbar .wrap{justify-content:center}}
 header.site{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--char)}
+.brand{display:flex;flex-shrink:0;white-space:nowrap;align-items:center;gap:10px;text-decoration:none;color:var(--char)}
 .brand img{width:60px;height:60px}
 .brand span{font-family:'Inter',system-ui,sans-serif;font-size:1.15rem;font-weight:600;line-height:1.1}
 .brand b{color:var(--jungle2);font-weight:600}
-.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.navlinks a{color:var(--char2);text-decoration:none;font-size:.9rem;font-weight:500}
+.navlinks{display:flex;gap:12px;align-items:center;white-space:nowrap}
+.navlinks a{color:var(--char2);text-decoration:none;font-size:.86rem;font-weight:500}
 .navlinks a:hover,.navlinks a[aria-current="page"]{color:var(--papaya2)}
 .nav-cta{background:var(--jungle);color:#fff!important;padding:8px 16px;border-radius:24px}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:1rem;cursor:pointer}
-@media(max-width:940px){
-  .navlinks{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:flex-start;padding:16px 22px;border-bottom:1px solid var(--line)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:1rem;cursor:pointer}
+@media(max-width:1120px){
+  .navlinks{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:flex-start;gap:18px;padding:16px 22px;border-bottom:1px solid var(--line)}
   .navlinks.open{display:flex}
   .burger{display:block}
 }
@@ -158,3 +158,9 @@ footer.site a:hover{color:var(--gold)}
 .heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
+
+/* save buttons in lists, chart caption, phone link */
+main li .sl-save{margin-left:10px}
+@media(max-width:640px){main li .sl-save{display:flex;margin:4px 0 6px}}
+.cal caption{text-align:left}
+a[href^="https://wa.me"]{white-space:nowrap}
