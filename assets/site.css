@@ -8,7 +8,7 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{font-family:'Sora',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;font-size:16.5px}
-h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;line-height:1.15;font-weight:600;color:var(--char)}
+h1,h2,h3,h4{font-family:'Inter',system-ui,sans-serif;line-height:1.15;font-weight:600;color:var(--char)}
 a{color:var(--jungle2)}
 a:hover{color:var(--papaya2)}
 img{max-width:100%;height:auto}
@@ -27,7 +27,7 @@ header.site{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px s
 .nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--char)}
 .brand img{width:60px;height:60px}
-.brand span{font-family:'Fraunces',Georgia,serif;font-size:1.15rem;font-weight:600;line-height:1.1}
+.brand span{font-family:'Inter',system-ui,sans-serif;font-size:1.15rem;font-weight:600;line-height:1.1}
 .brand b{color:var(--jungle2);font-weight:600}
 .navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .navlinks a{color:var(--char2);text-decoration:none;font-size:.9rem;font-weight:500}
@@ -118,7 +118,7 @@ th{background:var(--cream2)}
 
 /* faq */
 .faq details{border-bottom:1px solid var(--line);padding:12px 0}
-.faq summary{cursor:pointer;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.08rem}
+.faq summary{cursor:pointer;font-family:'Inter',system-ui,sans-serif;font-weight:600;font-size:1.08rem}
 .faq details p{margin-top:8px}
 
 /* form */
@@ -141,3 +141,20 @@ footer.site a:hover{color:var(--gold)}
 .fgrid h2{font-family:'Sora',sans-serif;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
 .fgrid a{display:block;margin-bottom:6px}
 .fbottom{border-top:1px solid #3a362f;margin-top:26px;padding-top:16px;font-size:.82rem;text-align:center;color:#b3a890}
+
+/* hero buttons */
+.herocta{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 4px}
+.btn-alt{background:#fff;color:var(--jungle);box-shadow:inset 0 0 0 2px var(--jungle)}
+.btn-alt:hover{background:var(--jungle);color:#fff}
+/* season calendar */
+.cal td,.cal th{text-align:center;padding:8px 6px;font-size:.86rem}
+.cal th[scope=row]{text-align:left;white-space:nowrap}
+.cal .o{background:#d9efdf;color:#14402a;font-weight:700}
+.cal .c{background:#f8ded6;color:#7a2410}
+.cal .m{background:#fff1cf;color:#5f4300}
+.heart-line{background:#101828;text-align:center;padding:12px 0 26px;font-size:14.5px}
+.heart-line a{color:#F2F5FA;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:650}
+.heart-line a:hover{color:#fff;text-decoration:underline}
+.heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.heart{animation:none}}
