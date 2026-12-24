@@ -128,7 +128,7 @@ th{background:var(--cream2)}
 .field{display:flex;flex-direction:column;gap:5px}
 .field label{font-size:.84rem;font-weight:600}
 .field input,.field select,.field textarea{border:1px solid #cdbfa6;border-radius:9px;padding:11px 12px;font:inherit;background:#fff}
-.btn{display:inline-block;background:var(--papaya2);color:#fff;border:0;border-radius:28px;padding:12px 24px;font-weight:600;font:inherit;cursor:pointer;text-decoration:none}
+.btn{display:inline-block;background:#d34200;color:#fff;border:0;border-radius:28px;padding:12px 24px;font-weight:600;font:inherit;cursor:pointer;text-decoration:none}
 .btn:hover{background:#a3420f;color:#fff}
 
 /* footer */

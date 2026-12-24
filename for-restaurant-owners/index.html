@@ -100,7 +100,7 @@ header{position:sticky;top:0;z-index:300;background:#ffffff;backdrop-filter:blur
 .sr-empty{padding:16px 20px;color:var(--mute);font-family:'Sora';font-size:.9rem}
 
 .hero-cta{display:flex;gap:13px;flex-wrap:wrap;justify-content:center;margin-bottom:30px}
-.btn{display:inline-block;background:var(--papaya2);color:#fff;padding:14px 30px;border-radius:32px;font-weight:600;font-size:1.01rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .25s,background .2s;font-family:'Sora';box-shadow:0 10px 26px rgba(255,122,61,.28)}
+.btn{display:inline-block;background:#d34200;color:#fff;padding:14px 30px;border-radius:32px;font-weight:600;font-size:1.01rem;border:0;cursor:pointer;transition:transform .2s,box-shadow .25s,background .2s;font-family:'Sora';box-shadow:0 10px 26px rgba(255,122,61,.28)}
 .btn:hover{transform:translateY(-2px);background:var(--papaya);box-shadow:0 16px 36px rgba(255,122,61,.4)}
 .btn-out{background:transparent;border:1.5px solid var(--jungle);color:var(--jungle);box-shadow:none}
 .btn-out:hover{background:var(--jungle);color:#fff}
@@ -311,7 +311,7 @@ header{position:sticky;top:0;z-index:300;background:#ffffff;backdrop-filter:blur
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--papaya2)}
 .field.full{grid-column:1/-1}
 
-footer{background:var(--char);color:#bdb3a2;padding:60px 0 30px}
+footer{background:var(--char);color:#8d857a;padding:60px 0 30px}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:38px;margin-bottom:38px}
 .foot-grid h4{font-family:'Sora';font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--papaya2);margin-bottom:15px}
 .foot-grid a{display:block;color:#bdb3a2;font-family:'Sora';font-size:.91rem;margin-bottom:9px}
@@ -319,7 +319,7 @@ footer{background:var(--char);color:#bdb3a2;padding:60px 0 30px}
 .foot-grid p{font-family:'Sora';font-size:.91rem;margin-bottom:9px}
 .foot-wm{font-family:'Inter',system-ui,sans-serif;font-size:1.35rem;color:var(--cream);margin-bottom:12px}
 .foot-wm .b{color:var(--papaya2)}
-.foot-bottom{border-top:1px solid #3a362f;padding-top:24px;text-align:center;font-size:.84rem;color:#897f6f}
+.foot-bottom{border-top:1px solid #3a362f;padding-top:24px;text-align:center;font-size:.84rem;color:#8c8271}
 .foot-bottom a{color:var(--papaya2)}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
@@ -411,6 +411,13 @@ footer{background:var(--char);color:#bdb3a2;padding:60px 0 30px}
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Belize Restaurants Guide" data-mode="food" data-accent="#0f6e6e"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
+<style>footer a[href*="eyetoad.com"],p a[data-eml],p a[href^="tel:"]{text-decoration:underline!important}</style>
 </head>
 <body>
 
@@ -506,7 +513,7 @@ footer{background:var(--char);color:#bdb3a2;padding:60px 0 30px}
   <button class="scx-btn" type="submit">Request my free listing</button>
   <p class="scx-note" id="scx-form-msg" role="status" aria-live="polite">We reply within one business day and only use your details to set up your listing.</p>
 </form>
-<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php#'+f.getAttribute('data-a')+'@'+f.getAttribute('data-b');f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
+<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php';f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
 </div></section>
 <section id="faq" aria-labelledby="faq-h"><div class="scx-w">
   <h2 id="faq-h">Questions owners ask</h2>
@@ -556,6 +563,7 @@ footer{background:var(--char);color:#bdb3a2;padding:60px 0 30px}
       <p style="margin-top:8px">Belize Restaurants &middot; Where to Eat in Belize &middot; Belizean Food Guide &middot; Best Restaurants San Pedro, Caye Caulker &amp; Placencia &middot; Belize Digital Menus</p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script>try{
 document.getElementById('burger').addEventListener('click',function(){document.getElementById('nav').classList.toggle('open');});
